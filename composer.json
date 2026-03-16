@@ -1,0 +1,29 @@
+{
+  "name": "enterprisealxtexh/filament-api-monitor",
+  "description": "A powerful Filament v5 plugin for API monitoring, rate limiting, and request logging",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Enterprise AlxTech",
+      "email": "dev@enterprise-alxtech.com"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "filament/filament": "^5.0",
+    "laravel/framework": "^12.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "EnterpriseAlxTech\\FilamentApiMonitor\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "EnterpriseAlxTech\\FilamentApiMonitor\\Providers\\FilamentApiMonitorServiceProvider"
+      ]
+    }
+  }
+}
